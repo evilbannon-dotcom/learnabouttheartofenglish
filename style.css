@@ -1,0 +1,134 @@
+body {
+    background: linear-gradient(#ffffff,rgb(233, 233, 233));
+    padding: 20px;
+}
+@font-face {
+    font-family: 'Papyrus';
+    src: url(papyrus.ttf);
+}
+#title {
+    font-size: 50px;
+    background: linear-gradient(to right, #b6b6b6, #646464);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-align: left;
+    font-family: 'Arial', Helvetica, sans-serif;
+    display: inline-block;
+    width: 0;
+    animation: type-in 2s steps(40, end) forwards;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: .15em solid orange;
+    border-color: transparent;
+        animation: type-in 5s steps(40000, end) forwards }
+#header {
+    display: flex;
+    justify-content: space-between;
+    
+    background: linear-gradient(#eeeeee, #d1d1d1);
+    width : 100%;
+    margin-top: 0; 
+    border-radius: 20px;
+    text-align: center;
+}
+button {
+    background: radial-gradient(circle at center, #ffffff, #c4c4c4);
+    color: #505050;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    animation: animate-bg-position 5s alternate infinite;
+}
+h1 {
+    color: #2d2a6e;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+textarea {
+    color: #0f0f0f;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    width:inherit;
+}
+
+#game-cont {
+    background: linear-gradient(#ffffff,rgb(168, 168, 168));
+    color: #2d2a6e;
+    padding: 5px;
+    border-radius: 5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    box-sizing: border-box;
+    width: 100;
+    width: 350px;
+    height: auto;
+}
+
+#gameheader {
+    display: flex;
+    text-align: center;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+}
+#game-image {
+    width: auto;
+    height: 120px;
+    border-radius: 5px;
+    text-align: center;
+}
+#watermark {
+    color: #000000;
+    font-family: arial, Helvetica, sans-serif;
+    font-size: x-small;
+}
+#label {
+    color: #000000;
+    font-family: arial, Helvetica, sans-serif;
+    font-size: large;
+}
+#warning {
+    color: #ff0000;
+    font-family: arial, Helvetica, sans-serif;
+    font-size: x-large;
+    font-weight: 900;
+}
+.games {
+    display: none;
+}
+.games.shown {
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+    gap: 20px;
+    
+    
+}
+#honor-title {
+    color: #88ff00;
+    font-family: arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.loginscreen {
+    display: block;
+    margin: 0 auto;
+    width: 700px;
+    
+}
+.loginscreen.hide {
+    display:none;
+    margin: 0 auto;
+    width: 700px;
+    
+}
+video {
+    width: auto;
+    height: 500px;
+    border-radius: 5px;
+}
+
+@keyframes type-in {
+    from { width: 0%; }
+    to { width: 100%; }
+}

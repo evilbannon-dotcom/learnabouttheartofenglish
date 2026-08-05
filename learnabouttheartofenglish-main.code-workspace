@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../xyz-main-semag-bit-planes/xyz-main-semag-bit-planes/semag/bit-planes"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5501,
+		"liveServer.settings.multiRootWorkspaceName": "learnabouttheartofenglish-main"
+	}
+}
